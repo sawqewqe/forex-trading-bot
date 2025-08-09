@@ -1,0 +1,8 @@
+numpy
+pandas
+requests
+flask
+pytest
+alpaca-trade-api==3.0.0
+pandas==1.5.3
+numpy==1.24.3

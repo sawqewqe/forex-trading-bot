@@ -1,0 +1,9 @@
+Optimal Parameters for AAPL - 3Min:
+wick_ratio = 2.0
+risk_reward = 3.0
+min_wick_size = 0.02
+timeframe = 3Min
+
+Expected Performance:
+Win Rate: 72.3%
+Total Profit: $306.88

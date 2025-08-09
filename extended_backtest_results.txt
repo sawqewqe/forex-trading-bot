@@ -1,0 +1,9 @@
+=== EXTENDED BACKTEST RESULTS ===
+
+WINNER: 3Min Winner
+Config: {'name': '3Min Winner', 'timeframe': '3Min', 'wick_ratio': 1.0, 'risk_reward': 2.0, 'min_wick_size': 0.02}
+Performance over 20.8 days:
+  Total Trades: 3967
+  Win Rate: 69.5%
+  Total Profit: $966.79
+  Monthly Performance: 5712 trades, $1392.18 profit

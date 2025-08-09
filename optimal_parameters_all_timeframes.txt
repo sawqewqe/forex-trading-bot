@@ -1,0 +1,31 @@
+=== MULTI-TIMEFRAME OPTIMIZATION RESULTS ===
+
+OVERALL WINNER: 3Min
+Optimal Parameters:
+  timeframe = '3Min'
+  wick_ratio = 1.0
+  risk_reward = 2.0
+  min_wick_size = 0.02
+
+Expected Performance:
+  Total Trades: 777
+  Win Rate: 72.1%
+  Total Profit: $307.97
+  Score: 1724.61
+
+=== FULL RANKING ===
+
+Rank 1: 3Min
+  Parameters: {'wick_ratio': 1.0, 'risk_reward': 2.0, 'min_wick_size': 0.02, 'timeframe': '3Min'}
+  Score: 1724.61
+  Trades: 777, Win Rate: 72.1%, Profit: $307.97
+
+Rank 2: 1Min
+  Parameters: {'wick_ratio': 1.5, 'risk_reward': 2.5, 'min_wick_size': 0.02, 'timeframe': '1Min'}
+  Score: 1173.65
+  Trades: 709, Win Rate: 73.3%, Profit: $225.70
+
+Rank 3: 5Min
+  Parameters: {'wick_ratio': 1.2, 'risk_reward': 2.5, 'min_wick_size': 0.02, 'timeframe': '5Min'}
+  Score: 833.00
+  Trades: 488, Win Rate: 70.5%, Profit: $242.15

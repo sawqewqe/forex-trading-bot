@@ -1,0 +1,1 @@
+curl -X POST http://127.0.0.1:5000/webhook -H "Content-Type: application/json" -d "{\"action\": \"buy\", \"epic\": \"CS.D.EURUSD.CFD.IP\", \"quantity\": 1, \"price\": 1.1000}"
